@@ -1,14 +1,14 @@
 import React, { useState } from "react";
 
 const photos = {
-  hero: "./images/hero-car.jpg",
-  changeover: "./images/car-mechanic-worker-repairing-suspension-of-lifted-automobile-at-auto-repair-garage-shop.jpg",
-  install: "./images/tire-changer.jpg",
-  balance: "./images/inside-a-tire-shop.jpg",
-  tires: "./images/dirty-car-tires-stacked-in-front-of-mechanic.jpg",
-  liner: "./images/fitted-rubber-mat.jpg",
-  interior: "./images/tailored-rubber-mat.jpg",
-  cargo: "./images/fitted-rubber-mat.jpg",
+  hero: "../hero-car.jpg",
+  changeover: "../car-mechanic-worker-repairing-suspension-of-lifted-automobile-at-auto-repair-garage-shop.jpg",
+  install: "../tire-changer.jpg",
+  balance: "../inside-a-tire-shop.jpg",
+  tires: "../dirty-car-tires-stacked-in-front-of-mechanic.jpg",
+  liner: "../fitted-rubber-mat.jpg",
+  interior: "../tailored-rubber-mat.jpg",
+  cargo: "../fitted-rubber-mat.jpg",
 };
 
 const services = [
@@ -100,7 +100,7 @@ function Icon({ name, size = 20, className = "" }) {
 function Wordmark({ light = false }) {
   return (
     <a className={`wordmark ${light ? "wordmark-light" : ""}`} href="#home" aria-label="SABOK TIRE & MAT home">
-      <img className="wordmark-image" src={light ? "./images/sabok-logo-footer.png" : "./images/sabok-logo-header.png"} alt="" />
+      <img className="wordmark-image" src={light ? "../sabok-logo-footer.png" : "../sabok-logo-header.png"} alt="" />
     </a>
   );
 }
